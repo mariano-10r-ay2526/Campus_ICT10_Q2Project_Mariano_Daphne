@@ -10,15 +10,146 @@
     <script type="module" src="https://pyscript.net/releases/2026.7.3/core.js"></script>
 </head>
 
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+    body {
+        margin: 0;
+        padding-top: 70px;
+        box-sizing: border-box;
+        min-height: 100vh;
+        color: #fff;
+        font-family: system-ui, 'Poppins', sans-serif;
+        background-color: #111;
+    }
+
+    #output {
+        box-sizing: border-box;
+        width: calc(100% - 32px);
+        max-width: 560px;
+        margin: 48px auto 96px;
+        padding: 56px 32px 32px;
+        position: relative;
+        background: rgba(0, 0, 0, .72);
+        border-radius: 8px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, .5);
+        line-height: 1.7;
+        font-size: 1.05rem;
+        overflow-wrap: anywhere;
+    }
+
+    #output::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 16px;
+        background: #e55850;
+        border-radius: 8px 8px 0 0;
+    }
+
+    #output div:nth-child(1) {
+        color: #e55850;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        font-size: .9rem;
+        font-weight: bold;
+    }
+
+    #output div:nth-child(2) {
+        font-size: 2.2rem;
+        font-weight: 800;
+        line-height: 1.2;
+    }
+
+    #output div:nth-child(3) {
+        color: #fff;
+        margin-bottom: 24px;
+    }
+
+    #output div:nth-child(4),
+    #output div:nth-child(6),
+    #output div:nth-child(8),
+    #output div:nth-child(10) {
+        margin-top: 20px;
+        color: #e55850;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        font-size: .9rem;
+        font-weight: bold;
+    }
+
+    #output div:nth-child(12) {
+        margin-top: 28px;
+        padding: 16px 20px;
+        font-style: italic;
+        background: rgba(255, 255, 255, .1);
+        border-left: 4px solid #e55850;
+        border-radius: 0 4px 4px 0;
+    }
+
+    nav {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        z-index: 10;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+        padding: 12px 20px;
+        background: white;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+    }
+
+   nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 10;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px 20px;
+    background: white;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    font-family: Arial, sans-serif;
+}
+
+nav a {
+    color: #1e293b;
+    text-decoration: none;
+    font-size: 14px;
+    padding: 8px 16px;
+    border: 2px solid #e2e8f0;
+    border-radius: 8px;
+}
+
+nav a:hover {
+    border-color: #4f46e5;
+    color: #4f46e5;
+}
+
+nav a.active {
+    background: #4f46e5;
+    border-color: #4f46e5;
+    color: white;
+}
+</style>
+
 <body>
   <nav>
-    <a href="homepage.html">Homepage</a>
-    <a href="elementchecker.html">Element Checker</a>
-    <a href="clubmembers.html">School Club Members</a>
+    <a href="index.html">Homepage</a>
+    <a href="element_checker.html">Element Checker</a>
+    <a href="club_members.html">School Club Members</a>
     <a href="meet_the_creator.html" class="active">Meet the Creator</a>
   </nav>
 
 
+<div id="output"></div>
 <div id="div1"></div>
 <script type="py" src="main4.py"></script>
 </body>
