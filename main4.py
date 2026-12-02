@@ -1,4 +1,4 @@
-from pyscript import display
+from pyscript, import display
 
 creator = {
     'name': 'Daphne Annika Mariano',
