@@ -18,8 +18,7 @@ sections = {
 display(creator['name'], target='output')
 display(creator['interests'], target='output')
 
-for title in sections:
-    display(title, target='div1')
-    display(sections[title], target='div1')
+display(title, target='div1')
+display(sections[title], target='div1')
 
 display(f'“{creator["quote"]}” - {creator["author"]}', target='output')
